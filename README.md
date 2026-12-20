@@ -9,7 +9,7 @@ Proyecto final del módulo de Backend con JavaScript y Node.js. Contiene una cla
 | `ProductManager.js` | Clase `ProductManager` con los métodos para agregar, obtener, buscar y actualizar productos. |
 | `test.js` | Script de pruebas que usa la clase y muestra los resultados y errores en consola. |
 | `README.md` | Este documento. |
-| `evidencias/` | Capturas de pantalla de la consola con la ejecución de las pruebas. |
+| `captura1.png` a `captura4.png` | Capturas de pantalla de la consola con la ejecución de las pruebas. |
 
 ## Pre-requisitos
 
@@ -88,23 +88,23 @@ Las líneas que empiezan con `OK` son pruebas que funcionaron y las que empiezan
 
 ## Evidencias
 
-Capturas de pantalla de la consola con la ejecución de `node test.js`, en orden (están en la carpeta [`evidencias/`](./evidencias)):
+Capturas de pantalla de la consola con la ejecución de `node test.js`, en orden (están en la raíz del repositorio):
 
 **1. Inicio: arreglo vacío y productos agregados con IDs autoincrementales**
 
-![Captura 1](evidencias/captura1.png)
+![Captura 1](captura1.png)
 
 **2. Obtener todos los productos y buscar por ID**
 
-![Captura 2](evidencias/captura2.png)
+![Captura 2](captura2.png)
 
 **3. Actualizaciones válidas y errores al actualizar**
 
-![Captura 3](evidencias/captura3.png)
+![Captura 3](captura3.png)
 
 **4. Validaciones al agregar y estado final**
 
-![Captura 4](evidencias/captura4.png)
+![Captura 4](captura4.png)
 
 ## Autor
 
